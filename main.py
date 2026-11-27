@@ -1,5 +1,5 @@
 print(1)
-print(i)
+print(4)
 print(7)
 print(AXAXAXAXAXAXAXAX)
 print(2)

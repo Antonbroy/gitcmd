@@ -1,3 +1,3 @@
 print(1)
-print(i)
-print(7)
+print(2)
+print(3)
